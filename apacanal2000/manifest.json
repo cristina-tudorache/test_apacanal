@@ -1,0 +1,12 @@
+{
+  "domain": "apacanal2000",
+  "name": "Apa Canal 2000",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/example/apacanal2000",
+  "iot_class": "cloud_polling",
+  "requirements": [
+    "beautifulsoup4>=4.12.0"
+  ],
+  "version": "1.0.1"
+}
